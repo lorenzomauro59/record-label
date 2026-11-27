@@ -11,7 +11,7 @@ export default function MusicPlayer() {
   const beatportEmbedCode = `<iframe
     title="Holobeat Records – Beatport Release"
     style="border-radius:12px"
-    src="https://embed.beatport.com/?id=7605015&type=release"
+    src="https://embed.beatport.com/?id=7681465&type=release"
     width="100%"
     height="352"
     frameborder="0"
@@ -21,7 +21,7 @@ export default function MusicPlayer() {
   const spotifyEmbedCode = `<iframe
     title="Holobeat Records – Spotify Album"
     style="border-radius:12px"
-    src="https://open.spotify.com/embed/album/5VTxvTVsBEZGXOvOmSAtpa?utm_source=generator&si=cf63f709a05b4459"
+    src="https://open.spotify.com/embed/album/3tMLmSRnXe0E6qTMGpH5IM?utm_source=generator&si=53df8482debd44ba"
     width="100%"
     height="352"
     frameBorder="0"
